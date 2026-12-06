@@ -32,7 +32,6 @@ report: file versions 21000, no recoveries, no unknown values, consistency check
 - [Limitations](#limitations)
 - [Development and testing](#development-and-testing)
 - [Reporting a file that fails](#reporting-a-file-that-fails)
-- [Related projects](#related-projects)
 - [Acknowledgements](#acknowledgements)
  
 ## Features
@@ -155,7 +154,7 @@ DesignSpark gives no format specification and no compatibility promise, so any f
 ## Limitations
  
 - **Big version jumps aren't recovered.** Recovery handles one or two changes per file. The jump from file version 21000 to 23000 made seven changes, including a moved field. Recovery finds the first few, and then the file is refused.
-- **DesignSpark PCB 13 isn't supported.** It writes format version 29002, which this decoder has never seen. See [Related projects](#related-projects).
+- **DesignSpark PCB 13 isn't supported.** It writes format version 29002, which this decoder has never seen.
 - **Some features are untested,** because the reference designs don't use them: multi-gate parts, bottom-side components, multiple schematic sheets and dimensions. Seven files from other authors are refused because of variants in gate maps, symbol instances and free text that aren't understood yet.
 - **Pad shape code 3 is unidentified.** The evidence points to an oval pad. It converts as a rounded rectangle and is reported.
 - **Some settings are skipped:** design rule sets beyond basic clearances, net classes, grids and the DesignSpark defaults block.
@@ -205,6 +204,9 @@ DesignSpark is a trademark of RS Group. This project isn't affiliated with or en
  
 ## License
 
+ds2kicad is free software, licensed the same way as KiCad: under the [GNU General Public License, version 3 or (at your option) any later version](LICENSE) (SPDX: `GPL-3.0-or-later`).
+
+```
 This program is free software: you can redistribute it and/or modify it under the terms of
 the GNU General Public License as published by the Free Software Foundation, either
 version 3 of the License, or (at your option) any later version.
