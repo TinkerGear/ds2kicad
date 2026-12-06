@@ -1,0 +1,826 @@
+{
+ "Charger_Gen2_V1": {
+  "convert_ok": true,
+  "convert_s": 1.2,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {
+   "label_dangling": 13,
+   "pin_not_connected": 27
+  },
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 3,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 435
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 393,
+   "pads": 393
+  },
+  "planes": {
+   "Charger_Gen2_V1 - +5Vcc Plane (Powerplane).gbr": {
+    "connected": 15,
+    "disagree": 0,
+    "items": 237,
+    "layer": "+5Vcc_Plane"
+   },
+   "Charger_Gen2_V1 - GND Plane (Powerplane).gbr": {
+    "connected": 81,
+    "disagree": 0,
+    "items": 237,
+    "layer": "GND_Plane"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Charger_Gen2_V1.pcb": 20000,
+    "Charger_Gen2_V1.sch": 20000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Charger_Gen2_V2": {
+  "convert_ok": true,
+  "convert_s": 1.3,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {
+   "label_dangling": 11,
+   "pin_not_connected": 27
+  },
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 5,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 447
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 403,
+   "pads": 403
+  },
+  "planes": {
+   "Charger_Gen2_V2 - +5Vcc Plane (Powerplane).gbr": {
+    "connected": 15,
+    "disagree": 0,
+    "items": 246,
+    "layer": "+5Vcc_Plane"
+   },
+   "Charger_Gen2_V2 - GND Plane (Powerplane).gbr": {
+    "connected": 83,
+    "disagree": 0,
+    "items": 246,
+    "layer": "GND_Plane"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Charger_Gen2_V2.pcb": 20000,
+    "Charger_Gen2_V2.sch": 20000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Charger_Gen2_V3": {
+  "convert_ok": true,
+  "convert_s": 1.6,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {
+   "label_dangling": 11,
+   "pin_not_connected": 27
+  },
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 5,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 447
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 403,
+   "pads": 403
+  },
+  "planes": {
+   "Charger_Gen2_V3 - +5Vcc Plane (Powerplane).gbr": {
+    "connected": 15,
+    "disagree": 0,
+    "items": 248,
+    "layer": "+5Vcc_Plane"
+   },
+   "Charger_Gen2_V3 - GND Plane (Powerplane).gbr": {
+    "connected": 85,
+    "disagree": 0,
+    "items": 248,
+    "layer": "GND_Plane"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Charger_Gen2_V3.pcb": 20000,
+    "Charger_Gen2_V3.sch": 20000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [
+    {
+     "bytes": 225,
+     "cls": "CError",
+     "desc": "skipped 3 objects of unknown class CError (225 bytes, each ending where the next begins)",
+     "file": "Charger_Gen2_V3.pcb",
+     "kind": "skipobj",
+     "objects": 3
+    }
+   ],
+   "skipped_classes": [
+    {
+     "bytes": 225,
+     "cls": "CError",
+     "file": "Charger_Gen2_V3.pcb"
+    }
+   ],
+   "unknown_values": {}
+  }
+ },
+ "Charger_Gen2_V4": {
+  "convert_ok": true,
+  "convert_s": 1.4,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {
+   "label_dangling": 4,
+   "pin_not_connected": 12
+  },
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 5,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 572
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 523,
+   "pads": 523
+  },
+  "planes": {
+   "Charger_Gen2_V4 - +5Vcc Plane (Powerplane).gbr": {
+    "connected": 17,
+    "disagree": 0,
+    "items": 348,
+    "layer": "+5Vcc_Plane"
+   },
+   "Charger_Gen2_V4 - GND Plane (Powerplane).gbr": {
+    "connected": 106,
+    "disagree": 0,
+    "items": 348,
+    "layer": "GND_Plane"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Charger_Gen2_V4.pcb": 21000,
+    "Charger_Gen2_V4.sch": 21000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Charger_Gen2_V5": {
+  "convert_ok": true,
+  "convert_s": 1.1,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {
+   "label_dangling": 6,
+   "pin_not_connected": 5
+  },
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 4,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 322
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 255,
+   "pads": 255
+  },
+  "planes": {
+   "Charger_Gen2_V5 - +5Vcc Plane (Powerplane).gbr": {
+    "connected": 16,
+    "disagree": 0,
+    "items": 235,
+    "layer": "+5Vcc_Plane"
+   },
+   "Charger_Gen2_V5 - GND Plane (Powerplane).gbr": {
+    "connected": 63,
+    "disagree": 0,
+    "items": 235,
+    "layer": "GND_Plane"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Charger_Gen2_V5.pcb": 23000,
+    "Charger_Gen2_V5.sch": 23000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Leaf_VCU_V1": {
+  "convert_ok": true,
+  "convert_s": 1.2,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {
+   "annular_width": 1
+  },
+  "erc": {
+   "label_dangling": 11,
+   "pin_not_connected": 16
+  },
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 3,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 417
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 356,
+   "pads": 356
+  },
+  "planes": {
+   "Leaf_VCU_V1 - +5Vcc Plane (Powerplane).gbr": {
+    "connected": 11,
+    "disagree": 0,
+    "items": 213,
+    "layer": "+5Vcc_Plane"
+   },
+   "Leaf_VCU_V1 - GND Plane (Powerplane).gbr": {
+    "connected": 73,
+    "disagree": 0,
+    "items": 213,
+    "layer": "GND_Plane"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Leaf_VCU_V1.pcb": 21000,
+    "Leaf_VCU_V1.sch": 21000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "M3_PCSController_V1": {
+  "convert_ok": true,
+  "convert_s": 1.3,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {
+   "annular_width": 1
+  },
+  "erc": {
+   "label_dangling": 9,
+   "pin_not_connected": 18
+  },
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 3,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 449
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 386,
+   "pads": 386
+  },
+  "planes": {
+   "M3_PCSController_V1 - +5Vcc Plane (Powerplane).gbr": {
+    "connected": 16,
+    "disagree": 0,
+    "items": 234,
+    "layer": "+5Vcc_Plane"
+   },
+   "M3_PCSController_V1 - GND Plane (Powerplane).gbr": {
+    "connected": 79,
+    "disagree": 0,
+    "items": 234,
+    "layer": "GND_Plane"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "M3_PCSController_V1.pcb": 21000,
+    "M3_PCSController_V1.sch": 21000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "M3_spi_decoder_v1": {
+  "convert_ok": true,
+  "convert_s": 0.9,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.125,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 5.71
+   },
+   "top": {
+    "largest_blob_mm2": 0.125,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 5.101
+   }
+  },
+  "drc": {},
+  "erc": {},
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 0,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 127
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 102,
+   "pads": 102
+  },
+  "report": {
+   "file_versions": {
+    "M3_spi_decoder_v1.pcb": 23000,
+    "M3_spi_decoder_v1.sch": 23000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Tesla_M3_RDU_V2": {
+  "convert_ok": true,
+  "convert_s": 1.1,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {
+   "via_dangling": 2
+  },
+  "erc": {
+   "label_dangling": 9
+  },
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 2,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 341
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 338,
+   "pads": 338
+  },
+  "planes": {
+   "Tesla_M3_RDU_V2 - GND Plane (Power Plane).gbr": {
+    "connected": 62,
+    "disagree": 0,
+    "items": 216,
+    "layer": "GND_Plane"
+   },
+   "Tesla_M3_RDU_V2 - VCC3V3 Plane (Power Plane).gbr": {
+    "connected": 19,
+    "disagree": 0,
+    "items": 216,
+    "layer": "VCC3V3_Plane"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Tesla_M3_RDU_V2.pcb": 23000,
+    "Tesla_M3_RDU_V2.sch": 23000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Tesla_V1": {
+  "convert_ok": true,
+  "convert_s": 1.4,
+  "drc": {},
+  "erc": {},
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 15,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 488
+  },
+  "report": {
+   "file_versions": {
+    "Tesla_V1.pcb": 20000,
+    "Tesla_V1.sch": 20000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Tesla_V2": {
+  "convert_ok": true,
+  "convert_s": 1.5,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {},
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 15,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 608
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 569,
+   "pads": 569
+  },
+  "planes": {
+   "Tesla_V2 - Layer 2 (Powerplane).gbr": {
+    "connected": 130,
+    "disagree": 0,
+    "items": 450,
+    "layer": "Layer_2"
+   },
+   "Tesla_V2 - Layer 3 (Powerplane).gbr": {
+    "connected": 44,
+    "disagree": 0,
+    "items": 450,
+    "layer": "Layer_3"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Tesla_V2.pcb": 20000,
+    "Tesla_V2.sch": 20000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Tesla_V3": {
+  "convert_ok": true,
+  "convert_s": 1.6,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {},
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 15,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 600
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 561,
+   "pads": 561
+  },
+  "planes": {
+   "Tesla_V3 - Layer 2 (Powerplane).gbr": {
+    "connected": 131,
+    "disagree": 0,
+    "items": 456,
+    "layer": "Layer_2"
+   },
+   "Tesla_V3 - Layer 3 (Powerplane).gbr": {
+    "connected": 44,
+    "disagree": 0,
+    "items": 456,
+    "layer": "Layer_3"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Tesla_V3.pcb": 20000,
+    "Tesla_V3.sch": 20000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Tesla_V4B": {
+  "convert_ok": true,
+  "convert_s": 1.5,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {},
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 15,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 575
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 532,
+   "pads": 532
+  },
+  "planes": {
+   "Tesla_V4B - Layer 2 (Powerplane).gbr": {
+    "connected": 130,
+    "disagree": 0,
+    "items": 453,
+    "layer": "Layer_2"
+   },
+   "Tesla_V4B - Layer 3 (Powerplane).gbr": {
+    "connected": 44,
+    "disagree": 0,
+    "items": 453,
+    "layer": "Layer_3"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Tesla_V4B.pcb": 23000,
+    "Tesla_V4B.sch": 23000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "Tesla_V4a": {
+  "convert_ok": true,
+  "convert_s": 1.5,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {},
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 15,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 579
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 534,
+   "pads": 534
+  },
+  "planes": {
+   "Tesla_V4a - Layer 2 (Powerplane).gbr": {
+    "connected": 130,
+    "disagree": 0,
+    "items": 452,
+    "layer": "Layer_2"
+   },
+   "Tesla_V4a - Layer 3 (Powerplane).gbr": {
+    "connected": 43,
+    "disagree": 0,
+    "items": 452,
+    "layer": "Layer_3"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "Tesla_V4a.pcb": 21000,
+    "Tesla_V4a.sch": 20000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ },
+ "batman_test_v1": {
+  "convert_ok": true,
+  "convert_s": 0.8,
+  "copper": {
+   "bottom": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   },
+   "top": {
+    "largest_blob_mm2": 0.0,
+    "only_kicad_mm2": 0.0,
+    "only_original_mm2": 0.0
+   }
+  },
+  "drc": {},
+  "erc": {},
+  "nets": {
+   "erc_unexplained": 0,
+   "only_ds_netless": 0,
+   "only_ds_with_net": 0,
+   "only_kicad": 0,
+   "partition_mismatch": 0,
+   "pins": 173
+  },
+  "paste": {
+   "bad": 0,
+   "flashes": 149,
+   "pads": 149
+  },
+  "planes": {
+   "batman_test_v1 - +5Vcc Plane (Power Plane).gbr": {
+    "connected": 9,
+    "disagree": 0,
+    "items": 71,
+    "layer": "+5Vcc_Plane"
+   },
+   "batman_test_v1 - GND Plane (Power Plane).gbr": {
+    "connected": 34,
+    "disagree": 0,
+    "items": 71,
+    "layer": "GND_Plane"
+   }
+  },
+  "report": {
+   "file_versions": {
+    "batman_test_v1.pcb": 23000,
+    "batman_test_v1.sch": 23000
+   },
+   "invariant_failures": [],
+   "recovered_layouts": [],
+   "skipped_classes": [],
+   "unknown_values": {}
+  }
+ }
+}

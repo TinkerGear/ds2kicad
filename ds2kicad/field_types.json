@@ -1,0 +1,555 @@
+{
+"CArea": {
+"fills": [
+"CDesignList"
+],
+"net": [
+"CNet"
+],
+"owner": [
+"null"
+],
+"shape": [
+"CDesignShape"
+],
+"style": [
+"CLineStyle"
+]
+},
+"CAttribute": {
+"name": [
+"CAttributeName"
+],
+"owner": [
+"CComponentInstance",
+"CPcbComponent"
+]
+},
+"CAttributeArray": {
+"names": [
+"CAttributeNameArray"
+],
+"owner": [
+"CComponentInstance",
+"CPcbComponent"
+]
+},
+"CAttributeName": {
+"owner": [
+"null"
+]
+},
+"CBoard": {
+"owner": [
+"null"
+],
+"shape": [
+"CDesignShape"
+],
+"style": [
+"CLineStyle"
+]
+},
+"CComponent": {
+"owner": [
+"null"
+],
+"pcb": [
+"CPcbComponent"
+]
+},
+"CComponentInstance": {
+"attrs": [
+"CAttributeArray",
+"null"
+],
+"component": [
+"CComponent"
+],
+"o0": [
+"null"
+],
+"syms": [
+"CSymbolInstanceArray"
+]
+},
+"CConnection": {
+"n1": [
+"CNode"
+],
+"n2": [
+"CNode"
+],
+"net": [
+"CNet"
+],
+"track": [
+"CTrack",
+"null"
+]
+},
+"CConnectionArray": {
+"owner": [
+"CNet"
+]
+},
+"CCopperInstance": {
+"copper": [
+"CFreeCopper"
+],
+"owner": [
+"CSymbolInstance"
+]
+},
+"CCopperInstanceArray": {
+"owner": [
+"CSymbolInstance"
+]
+},
+"CCopperTerminal": {
+"copper": [
+"CFreeCopper"
+],
+"o2": [
+"CNode"
+],
+"style": [
+"null"
+]
+},
+"CDesignCutout": {
+"owner": [
+"CFreeCopper"
+]
+},
+"CDesignList": {
+"owner": [
+"CArea"
+]
+},
+"CDesignShape": {
+"layer": [
+"CLayer",
+"null"
+],
+"owner": [
+"CArea",
+"CBoard",
+"CFreeCopper"
+]
+},
+"CDesignSpacings": {
+"owner": [
+"null"
+]
+},
+"CFreeCopper": {
+"owner": [
+"CSymbol",
+"null"
+],
+"shape": [
+"CDesignShape"
+],
+"style": [
+"CLineStyle"
+],
+"terms": [
+"CCopperTerminalArray",
+"null"
+]
+},
+"CFreePad": {
+"layer": [
+"CLayer",
+"null"
+],
+"o2": [
+"CNode",
+"null"
+],
+"owner": [
+"CSymbol",
+"null"
+],
+"style": [
+"CPadStyle"
+],
+"valpos": [
+"CValuePositionArray",
+"null"
+]
+},
+"CFreeText": {
+"owner": [
+"CSymbol",
+"null"
+],
+"style": [
+"CTextStyle"
+]
+},
+"CGate": {
+"owner": [
+"CScmComponent"
+]
+},
+"CGateArray": {
+"owner": [
+"CScmComponent"
+]
+},
+"CGateMap": {
+"owner": [
+"CPcbComponent"
+],
+"pins": [
+"CGatePinArray"
+]
+},
+"CGateMapArray": {
+"owner": [
+"CPcbComponent"
+]
+},
+"CGatePin": {
+"owner": [
+"CGateMap"
+]
+},
+"CGatePinArray": {
+"owner": [
+"CGateMap"
+]
+},
+"CJunction": {
+"node": [
+"CNode"
+],
+"o2": [
+"CNode"
+],
+"style": [
+"CPadStyle",
+"null"
+]
+},
+"CLayer": {
+"net": [
+"CNet",
+"null"
+],
+"owner": [
+"null"
+],
+"terms": [
+"CCopperTerminalArray",
+"null"
+],
+"type": [
+"CLayerType",
+"null"
+]
+},
+"CLayerSpan": {
+"l1": [
+"CLayer"
+],
+"l2": [
+"CLayer"
+],
+"net": [
+"null"
+],
+"owner": [
+"null"
+],
+"terms": [
+"null"
+],
+"type": [
+"null"
+]
+},
+"CLayerType": {
+"owner": [
+"null"
+]
+},
+"CLineStyle": {
+"owner": [
+"CArea",
+"CBoard",
+"CFreeCopper",
+"null"
+]
+},
+"CNet": {
+"conns": [
+"CConnectionArray",
+"null"
+],
+"netclass": [
+"CNetClass"
+],
+"nodes": [
+"CNodeArray",
+"null"
+],
+"owner": [
+"null"
+]
+},
+"CNetClass": {
+"owner": [
+"null"
+],
+"ts1": [
+"CTrackStyle",
+"null"
+],
+"ts2": [
+"CTrackStyle",
+"null"
+],
+"via": [
+"CPadStyle",
+"null"
+]
+},
+"CNetName": {
+"owner": [
+"CNode"
+],
+"style": [
+"CTextStyle"
+]
+},
+"CNode": {
+"item": [
+"CCopperTerminal",
+"CFreePad",
+"CJunction",
+"CPadInstance",
+"CVia"
+],
+"label": [
+"CNetName",
+"null"
+],
+"net": [
+"CNet"
+]
+},
+"CNodeArray": {
+"owner": [
+"CNet"
+]
+},
+"CPadInstance": {
+"node": [
+"CNode",
+"null"
+],
+"pad": [
+"CFreePad"
+],
+"style": [
+"CPadStyle",
+"null"
+],
+"sym": [
+"CSymbolInstance"
+],
+"valpos": [
+"CValuePositionArray"
+]
+},
+"CPadInstanceArray": {
+"owner": [
+"CSymbolInstance"
+]
+},
+"CPadStyle": {
+"owner": [
+"CFreePad",
+"CNetClass",
+"CPadInstance",
+"CVia",
+"null"
+]
+},
+"CPcbComponent": {
+"attrs": [
+"CAttributeArray"
+],
+"gatemaps": [
+"CGateMapArray"
+],
+"owner": [
+"CComponent"
+],
+"scm": [
+"CScmComponent"
+]
+},
+"CScmComponent": {
+"attrs": [
+"null"
+],
+"gates": [
+"CGateArray"
+],
+"owner": [
+"null"
+]
+},
+"CShapeSegment": {
+"next": [
+"CShapeSegment",
+"null"
+],
+"parent": [
+"CDesignCutout",
+"CDesignShape"
+]
+},
+"CSheet": {
+"owner": [
+"null"
+]
+},
+"CSymbol": {
+"coppers": [
+"CFreeCopperArray",
+"null"
+],
+"pads": [
+"CFreePadArray"
+],
+"texts": [
+"CFreeTextArray",
+"null"
+],
+"valpos": [
+"CValuePositionArray",
+"null"
+]
+},
+"CSymbolInstance": {
+"comp": [
+"CComponentInstance"
+],
+"coppers": [
+"CCopperInstanceArray",
+"null"
+],
+"pads": [
+"CPadInstanceArray"
+],
+"sheet": [
+"CSheet",
+"null"
+],
+"symbol": [
+"CSymbol"
+],
+"texts": [
+"CTextInstanceArray",
+"null"
+],
+"valpos": [
+"CValuePositionArray",
+"null"
+]
+},
+"CSymbolInstanceArray": {
+"owner": [
+"CComponentInstance"
+]
+},
+"CTextInstance": {
+"owner": [
+"CSymbolInstance"
+],
+"text": [
+"CFreeText"
+]
+},
+"CTextInstanceArray": {
+"owner": [
+"CSymbolInstance"
+]
+},
+"CTextStyle": {
+"owner": [
+"CFreeText",
+"null"
+]
+},
+"CTrack": {
+"layer": [
+"CLayer",
+"null"
+],
+"owner": [
+"CConnection"
+],
+"style": [
+"CTrackStyle"
+]
+},
+"CTrackSegment": {
+"next": [
+"CTrackSegment",
+"null"
+],
+"parent": [
+"CTrack"
+],
+"style": [
+"CTrackStyle"
+]
+},
+"CTrackStyle": {
+"owner": [
+"CNetClass",
+"CTrack",
+"CTrackSegment",
+"null"
+]
+},
+"CValuePosition": {
+"owner": [
+"CFreePad",
+"CPadInstance",
+"CSymbol",
+"CSymbolInstance"
+],
+"style": [
+"CTextStyle"
+]
+},
+"CValuePositionArray": {
+"owner": [
+"CFreePad",
+"CPadInstance",
+"CSymbol",
+"CSymbolInstance"
+]
+},
+"CVia": {
+"node": [
+"CNode"
+],
+"o2": [
+"CNode"
+],
+"span": [
+"CLayerSpan"
+],
+"style": [
+"CPadStyle"
+]
+}
+}
